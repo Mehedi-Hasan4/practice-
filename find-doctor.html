@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find a doctor</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.7/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="find-doctor-wrapper">
+        <div class="find-doctor-hero">
+            <div class="find-doctor-hero-wrapper">
+                <div class="hero-inner-content">
+                    <h2>Find a Doctor</h2>
+                    <p>Search more than 200+ care providers by name, specialty, or location,
+                        and schedule an in-person or telehealth appointment today.</p>
+                </div>
+            </div>
+        </div>
+        <div class="find-doctor-body-wrapper">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="find-doctor-search-box">
+                            <div class="form-group-left">
+                                <div class="search">
+                                    <label for="search">Search By Medical Specialty</label>
+                                    <input type="search" placeholder="Select Medical Specialty">
+                                </div>
+                                <div class="search">
+                                    <label for="search">Search By Location</label>
+                                    <input type="search" placeholder="Select Location">
+                                </div>
+                            </div>
+                            <div class="form-group-right">
+                                <div class="search">
+                                    <label for="search">Search By Name</label>
+                                    <input type="search" placeholder="e.g. ”Sander”, Elizabeth Sander">
+                                </div>
+                                <div class="submit-search">
+                                    <button type="submit" class="submit-search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="filter-box">
+                            <div class="active-fitler-box">
+                                <a href="#" class="clear-filter">Clear All Filters</a>
+                            </div>
+                            <div class="fliter-options">
+                                <div class="fitler-option-box">
+                                    <h4 class="filter-options-title">Languages</h4>
+                                    <select name="Languages" id="Languages">Filter by Language
+                                    <option value="English">English</option>
+                                    <option value="English">English</option>
+                                    <option value="English">English</option>
+                                    <option value="English">English</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="fliter-options">
+                                <div class="fitler-option-box">
+                                    <h4 class="filter-options-title">ACCEPTING NEW PATIENTS</h4>
+                                    <div class="fitler-option-box-list">
+                                        <span>
+                                            <input type="checkbox" name="yes" id="yes">
+                                            <label for="yes">Yes</label>
+                                        </span>
+                                        <span>
+                                            <input type="checkbox" name="no" id="no">
+                                            <label for="no">No</label>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="fliter-options">
+                                <div class="fitler-option-box">
+                                    <h4 class="filter-options-title">Gender</h4>
+                                    <div class="fitler-option-box-list">
+                                        <span>
+                                            <input type="checkbox" name="Male" id="Male">
+                                            <label for="Male">Male</label>
+                                        </span>
+                                        <span>
+                                            <input type="checkbox" name="Female" id="Female">
+                                            <label for="Female">Female</label>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="active-fitler-box">
+                                <a href="#" class="clear-filter">Clear All Filters</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-9">
+                        <div class="filter-results-bar">
+                            <div class="filter-results">
+                                <span>140 Doctors</span>
+                            </div>
+                            <div class="sorting-box">
+                                <select name="sorting" id="sorting">
+                                    <option value="sort_by">Sort by</option>
+                                    <option value="latest">Sort by Latest</option>
+                                    <option value="oldest">Sort by Oldest</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="single-doctor-details-box">
+                            <div class="single-doctor-img">
+                                <img src="assets/img/Neel J. Raval, MD.png" alt="">
+                            </div>
+                            <div class="single-doctor-content">
+                                <div class="single-doctor-top">
+                                    <h3 class="single-doctor-title">Neel J. Raval, MD</h3>
+                                    <p>Sports Medicine  |  Non-Operative Orthopedics</p>
+                                </div>
+                                <div class="single-doctor-patient-type">
+                                    <ul>
+                                        <li><i class="fa-regular fa-circle-check"></i> <span> Accepting New Patients</span></li>
+                                        <li><img src="assets/img/Frame 56.png" alt=""> <span> Offers Video Visits</span></li>
+                                    </ul>
+                                </div>
+                                <div class="single-doctor-bottom">
+                                    <h6 class="single-doctor-speciality">Wateridge Primary and Specialty Care</h6>
+                                    <p>5100 Goldleaf Circle, 2nd Floor <br> Los Angeles, CA 90056</p>
+                                </div>
+                            </div>
+                            <div class="single-doctor-schedule">
+                                <div class="single-doctor-schedule-title"><h4>Schedule an Appointment</h4></div>
+                                <div class="single-doctor-contact"><span><img src="assets/img/phone.png" alt=""> (323) 293-7171</span></div>
+                                <div class="single-doctor-appointment">
+                                    <div class="appointment-btn">
+                                        <a href="#">New Patient <img src="assets/img/Out.png" alt=""> </a>
+                                    </div>
+                                    <div class="appointment-btn">
+                                        <a href="#">Returning Patient <img src="assets/img/Out.png" alt=""> </a>
+                                    </div>
+                                    <p>Returning  patients schedule with MyChart.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="single-doctor-details-box">
+                            <div class="single-doctor-img">
+                                <img src="assets/img/Neel J. Raval, MD(1).png" alt="">
+                            </div>
+                            <div class="single-doctor-content">
+                                <div class="single-doctor-top">
+                                    <h3 class="single-doctor-title">Neel J. Raval, MD</h3>
+                                    <p>Sports Medicine  |  Non-Operative Orthopedics</p>
+                                </div>
+                                <div class="single-doctor-patient-type">
+                                    <ul>
+                                        <li><i class="fa-regular fa-circle-check"></i> <span> Accepting New Patients</span></li>
+                                        <li><img src="assets/img/Frame 56.png" alt=""> <span> Offers Video Visits</span></li>
+                                    </ul>
+                                </div>
+                                <div class="single-doctor-bottom">
+                                    <h6 class="single-doctor-speciality">Wateridge Primary and Specialty Care</h6>
+                                    <p>5100 Goldleaf Circle, 2nd Floor <br> Los Angeles, CA 90056</p>
+                                </div>
+                            </div>
+                            <div class="single-doctor-schedule">
+                                <div class="single-doctor-schedule-title"><h4>Schedule an Appointment</h4></div>
+                                <div class="single-doctor-contact"><span><img src="assets/img/phone.png" alt=""> (323) 293-7171</span></div>
+                                <div class="single-doctor-appointment">
+                                    <div class="appointment-btn">
+                                        <a href="#">New Patient <img src="assets/img/Out.png" alt=""> </a>
+                                    </div>
+                                    <div class="appointment-btn">
+                                        <a href="#">Returning Patient <img src="assets/img/Out.png" alt=""> </a>
+                                    </div>
+                                    <p>Returning  patients schedule with MyChart.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.7/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

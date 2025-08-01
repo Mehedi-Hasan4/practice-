@@ -1,0 +1,532 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Barlow", sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+}
+ul, li{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+    color: #4F4F4F;
+}
+.find-doctor-hero {
+  height: 227px;
+  background-image: url('assets/img/Pattern.svg fill.png');
+  background-color: #F4F2E7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-inner-content {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  margin-bottom: 90px;
+}
+.find-doctor-hero-wrapper {
+  max-width: 850px;
+  margin: 0 auto;
+}
+.hero-inner-content h2 {
+  position: relative;
+  min-width: 285px;
+  color: #00338E;
+  font-size: 40px;
+  font-weight: 500;
+}
+.hero-inner-content h2::after {
+  position: absolute;
+  top: 0;
+  right: 0;
+  content: '|';
+  color: #4F4F4F;
+}
+.hero-inner-content p {
+  color: #00338E;
+  font-size: 18px;
+}
+
+.active-fitler-box a.clear-filter {
+  color: #61A158;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+.active-fitler-box {
+  margin-bottom: 40px;
+}
+.filter-options-title {
+  color: #4F4F4F;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.fitler-option-box #Languages {
+  background: #fff;
+  border: 1px solid #EFEFEF;
+  width: 100%;
+  height: 43px;
+  border-radius: 4px;
+}
+.fliter-options {
+  margin-bottom: 28px;
+}
+.fitler-option-box-list {
+  display: flex;
+  flex-direction: column;
+}
+.fitler-option-box-list span label {
+  font-size: 16px;
+  font-weight: 400;
+  color: #4F4F4F;
+}
+.filter-results-bar {
+  display: flex;
+  justify-content: space-between;
+  height: 60px;
+  border-bottom: 1px solid #EFEFEF;
+  margin-bottom: 32px;
+}
+.filter-results span {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 500;
+  color: #00338E;
+}
+.sorting-box {
+  width: 156px;
+  background: #fff;
+  border: 1px solid #EFEFEF;
+  height: 35px;
+  border-radius: 4px;
+}
+.sorting-box select {
+  background: transparent;
+  border: navajowhite;
+  width: 100%;
+  height: 100%;
+  padding: 4px 12px;
+}
+.single-doctor-details-box {
+  display: flex;
+  align-items: start;
+  gap: 24px;
+  margin-bottom: 38px;
+  border-bottom: 1px solid #EFEFEF;
+  height: 266px;
+}
+.single-doctor-img {
+  width: 131px;
+  height: 131px;
+  border-radius: 50%;
+}
+.single-doctor-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 417px;
+}
+.single-doctor-top h3 {
+  font-size: 24px;
+  line-height: 30px;
+  color: #61A158;
+  letter-spacing: -1px;
+  font-weight: 500;
+}
+.single-doctor-top p {
+  font-size: 16px;
+  color: #7E7F8D;
+  line-height: 24px;
+  font-weight: 400;
+  margin: 0;
+}
+.find-doctor-search-box {
+  width: 1140px;
+  height: 129px;
+  background: #fff;
+  box-shadow: 0px 4px 4px #0002;
+  padding: 16px 24px 34px;
+  display: flex;
+  gap: 16px;
+  margin: 0 auto;
+  position: relative;
+  top: -100px;
+  border-radius: 4px;
+}
+.form-group-left, .form-group-right {
+  display: flex;
+  gap: 16px;
+  align-items: end;
+}
+.search {
+  display: flex;
+  flex-direction: column;
+}
+.search input {
+  width: 310px;
+  height: 52px;
+  border: 1px solid #D1D1D1;
+  border-radius: 4px;
+  padding: 18px 5px 18px 11px;
+}
+.search input::placeholder {
+  font-size: 11.63px;
+  color: #A3A3A3;
+}
+.search input:focus-visible {
+  outline: transparent;
+}
+.search label {
+  font-size: 16px;
+  color: #4F4F4F;
+  opacity: .75;
+  line-height: 22px;
+  padding-left: 8px;
+  margin-bottom: 2px;
+}
+.submit-search, .submit-search-btn {
+  width: 96px;
+  height: 50px;
+  background-color: #00338E;
+  color: #fff;
+  border-radius: 4px;
+  border: #00338E;
+  font-size: 20px;
+}
+
+.single-doctor-patient-type ul li {
+  list-style: none;
+  color: #545B68;
+}
+.single-doctor-patient-type ul {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+.single-doctor-patient-type ul li span {
+  font-size: 14px;
+  line-height: 20px;
+  color: #7E7F8D;
+  margin-left: 4px;
+}
+.single-doctor-bottom h6.single-doctor-speciality {
+  color: #61A158;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+}
+.single-doctor-bottom p {
+  color: #4F4F4F;
+  font-size: 16px;
+  line-height: 24px;
+}
+.single-doctor-schedule-title h4 {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 20px;
+  text-transform: uppercase;
+  color: #545B68;
+  margin: 0;
+}
+.single-doctor-schedule {
+  min-width: 254px;
+  height: 228px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.single-doctor-contact span {
+  color: #34A853;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+}
+.appointment-btn {
+  padding: 16px 28px 16px 32px;
+  background: #61A158;
+  border-left: 8px solid #3E7436;
+}
+.appointment-btn a {
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.single-doctor-appointment {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.single-doctor-appointment p {
+  color: #7E7F8D;
+  font-size: 12px;
+  font-style: italic;
+  text-align: center;
+  margin: 0;
+}
+
+
+@media screen and (max-width: 768px) {
+    .hero-inner-content {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: baseline;
+    gap: 0;
+    margin: 0;
+    }
+    .find-doctor-hero-wrapper {
+    padding: 40px;
+    }
+    .hero-inner-content h2::after {
+    content: '';
+    }
+    .hero-inner-content p {
+    margin: 0;
+    }
+    .find-doctor-hero {
+    height: 480px;
+    align-items: baseline;
+    }
+    .form-group-left {
+    flex-direction: column;
+    align-items: unset;
+    }
+    .find-doctor-search-box {
+    height: fit-content;
+    flex-direction: column;
+    width: 100%;
+    top: -210px;
+    position: absolute;
+    left: 0;
+    }
+    .form-group-right {
+    width: 100%;
+    flex: 1;
+    }
+    .search input {
+    width: 100%;
+    }
+    .form-group-right .search {
+    width: fit-content;
+    flex: 1;
+    }
+    .find-doctor-body-wrapper {
+    position: relative;
+    padding-top: 140px;
+    }
+    .single-doctor-details-box {
+    flex-direction: column;
+    height: fit-content;
+    padding-bottom: 40px;
+    }
+    .single-doctor-img {
+    margin: 0 auto;
+    }
+    .single-doctor-content {
+    min-width: unset;
+    }
+    .single-doctor-schedule {
+    width: 100%;
+    }
+}
+
+
+/* provider  page css start here  */
+
+.provider-details-content {
+  display: flex;
+  gap: 40px;
+}
+.provider-template-wrapper {
+  padding-top: 64px;
+}
+.provider-title {
+  font-size: 32px;
+  font-family: "Lora", serif;
+  font-weight: 500;
+  color: #00338E;
+  line-height: 40px;
+  margin-bottom: 8px;
+}
+.provider-titles-wrapper p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+  color: #222222;
+  font-family: "Barlow", sans-serif;
+}
+.provider-details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.provider-ratings-detail {
+  display: flex;
+}
+.star-wrapper {
+  color: #E8B109;
+}
+.rating-text {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  font-family: "Barlow", sans-serif;
+  color: #39892F;
+}
+.provider-information-list ul li:nth-child(1) {
+  color: #39892F;
+  font-weight: 600;
+  font-family: "Barlow", sans-serif;
+  font-size: 20px;
+  line-height: 28px;
+}
+.provider-information-list ul {
+  display: flex;
+  gap: 16px;
+  flex-direction: column;
+}
+.provider-information-list ul li {
+  display: flex;
+  gap: 10px;
+  color: #222222;
+  font-size: 16px;
+  line-height: 24px;
+  align-items: center;
+}
+.provider-information-list ul li:nth-child(2) {
+  padding-left: 6px;
+}
+.provider-about-wrapper {
+  padding-top: 44px;
+}
+.provider-about-title {
+  font-family: "Lora", serif;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 32px;
+  color: #00338E;
+  margin: 0;
+}
+.provider-about-wrapper p {
+  margin-bottom: 32px;
+  font-size: 16px;
+  line-height: 24px;
+  font-family: "Barlow", sans-serif;
+  color: #222222;
+  font-weight: 400;
+}
+.provider-about-desc .flex {
+  display: flex;
+  gap: 32px;
+}
+.provider-about-desc .flex p {
+  text-align: justify;
+}
+.sections-title {
+  color: #00338E;
+  font-family: "Lora", serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+  margin-bottom: 16px;
+}
+.insurance-details-list ul li {
+  list-style: disc;
+}
+.insurance-details-list ul {
+  padding-left: 20px;
+  column-count: 2;
+}
+.testimonials-details-list span {
+  font-weight: bold;
+}
+.testimonials-details-list ul li {
+  list-style: disc;
+}
+.testimonials-details-list ul {
+  padding-left: 20px;
+}
+.testimonials-details-list {
+  margin-bottom: 16px;
+}
+.location-box-item-content-title {
+  color: #34A853;
+  font-family: "Barlow", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+.location-box-item-content ul li {
+  color: #34A853;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+}
+.location-box-details-list {
+  display: flex;
+  gap: 36px;
+  margin-bottom: 40px;
+}
+.affiliate-details-list ul {
+  padding-left: 20px;
+}
+.affiliate-details-list ul li {
+  list-style: disc;
+}
+.border-span{
+    border-bottom:1px solid #DDDDDD ;
+    margin: 24px 0;
+}
+
+.sidebar-wrapper-title {
+  font-family: "Lora", serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #00338E;
+  margin-bottom: 12px;
+}
+.sidebar-booking-box .appointmnet-btn {
+  background: #39892F;
+}
+.sidebar-booking-box p {
+  font-size: 12px;
+  font-style: italic;
+  line-height: 20px;
+  font-weight: 600;
+}
+.sidebar-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+.sidebar-language-box h4 {
+  margin-bottom: 16px;
+}
+.sidebar-location-box .border-span {
+  margin: 16px 0;
+}
+.sidebar-location-box .see-all-location {
+  color: #39892F;
+  font-weight: 600;
+}
+
+.sidebar-booking-box .appointment-btn {
+  background-color: #39892F !important;
+}
